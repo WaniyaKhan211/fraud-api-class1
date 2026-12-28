@@ -1,0 +1,13 @@
+# virtual environment
+venv/
+.venv/
+# large data: download it, never commit it
+data/*.csv
+# trained models (see the README for the one exception)
+models/*.joblib
+# secrets
+.env
+# noise
+__pycache__/
+*.pyc
+logs/

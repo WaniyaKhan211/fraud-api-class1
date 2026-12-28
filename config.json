@@ -1,0 +1,11 @@
+{
+  "data_path": "data/creditcard.csv",
+  "model_path": "models/fraud_pipeline.joblib",
+  "metrics_path": "models/metrics.json",
+  "sample_rows": 30000,
+  "test_size": 0.2,
+  "seed": 42,
+  "model": "xgboost",
+  "features": ["Time", "V1", "V2", "V3", "V4", "V5", "V6", "V7", "V8", "V9", "V10", "Amount"],
+  "threshold": 0.5
+}
